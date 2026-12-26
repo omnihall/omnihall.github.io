@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<title>Omni Hall: pobierz grę</title>
+<meta name="description" content="Omni Hall: 37 gier w jednym pliku na komputer i telefon.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0A0D16;--ink:#f6f5f2;--deep:#171F34;--on:#f6f5f2;--card:#171F34;--acc:#FFB020}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Familjen Grotesk",system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1180px;margin:auto;padding:0 20px}
+header{background:var(--deep);color:var(--on)}
+header .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center;padding-block:56px 0}
+h1{font-size:clamp(40px,6.4vw,76px);line-height:1;margin:0 0 16px;letter-spacing:-.02em}
+h2{font-size:28px;line-height:1.15;margin:0 0 10px}
+p{margin:0 0 16px;max-width:60ch}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 40px}
+button,.b{font:inherit;font-weight:700;min-height:60px;font-size:20px;padding:12px 28px;border-radius:14px;border:0;cursor:pointer;background:var(--acc);color:#0C0F18}
+button:hover,.b:hover{filter:brightness(1.07)}.s{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+button:focus-visible,.b:focus-visible,summary:focus-visible{outline:3px solid #f6f5f2;outline-offset:3px}
+.pic{position:relative;padding-right:14%;align-self:end}
+.pic img{display:block;width:100%;height:auto;border-radius:14px 14px 0 0;border:4px solid rgba(255,255,255,.35);border-bottom:0}
+.pic img+img{position:absolute;right:0;bottom:0;width:25%;border-radius:16px 16px 0 0}
+main .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding-block:44px}
+section{background:var(--card);border-radius:20px;padding:28px}
+ol{margin:0;padding-left:22px}li{margin-bottom:8px}
+.all{grid-column:1/-1;background:none;padding:4px 0}
+#st{min-height:26px;font-weight:500}
+#fr{position:fixed;inset:0;z-index:9;background:#0A0D16}#fr[hidden]{display:none}#fr iframe{width:100%;height:100%;border:0;display:block}
+@media(max-width:760px){header .in,main .in{grid-template-columns:minmax(0,1fr)}header .in{gap:0;padding-top:36px}}
+.b{display:inline-flex;align-items:center;text-decoration:none}
+.go .s{background:transparent;color:inherit}
+.lg{display:flex;align-items:center;gap:.22em}.lg svg{width:.98em;height:.98em;flex:none}
+</style><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 512 512%22%3E%3Crect width=%22512%22 height=%22512%22 rx=%22112%22 fill=%22%23141a2a%22/%3E%3Cg transform=%22translate(69 69) scale(.7305)%22%3E%3Cpath fill=%22%23f4f3ee%22 d=%22M142 44.80A240 240 0 0 0 142 467.20ZM370 44.80A240 240 0 0 1 370 467.20ZM178 29.03A240 240 0 0 1 334 29.03V196H178Z%22/%3E%3Cpath fill=%22%23ffb020%22 d=%22M178 482.97V306A78 78 0 0 1 334 306V482.97A240 240 0 0 1 178 482.97Z%22/%3E%3C/g%3E%3C/svg%3E"></head><body>
+<header><div class="in"><div><h1 translate="no" class="lg"><svg class="mk" viewBox="16 16 480 480" aria-hidden="true"><path fill="currentColor" d="M142 44.80A240 240 0 0 0 142 467.20ZM370 44.80A240 240 0 0 1 370 467.20ZM178 29.03A240 240 0 0 1 334 29.03V196H178Z"/><path fill="#ffb020" d="M178 482.97V306A78 78 0 0 1 334 306V482.97A240 240 0 0 1 178 482.97Z"/></svg>Omni Hall</h1><p>37 gier w jednym pliku: 11 sportowych, 11 logicznych, 10 zręcznościowych i 5 horrorów. Bez kont, bez reklam, działa też bez internetu.</p>
+<div class="go"><a class="b" id="dl" href="omni-hall.html" download="omni-hall.html">Pobierz na komputer</a><a class="b s" id="ap" href="omni-hall.apk" download="omni-hall.apk">Pobierz na Androida</a><button class="s" id="pl">Zagraj na stronie</button></div><p id="st" role="status"></p></div>
+<div class="pic"><img src="pc.jpg" width="1280" height="800" alt="Wybór gier w Omni Hall: kolumny z okładkami"><img src="tel.jpg" width="585" height="1266" alt="Ekran startowy Omni Hall na telefonie"></div></div></header>
+<main><div class="in">
+<section><h2>Komputer: gra na pulpicie</h2><ol><li>Naciśnij „Pobierz na komputer”. W folderze Pobrane pojawi się plik omni-hall.html.</li><li>Przeciągnij go z folderu Pobrane na pulpit.</li><li>Kliknij dwa razy. Gra otworzy się w przeglądarce i działa też bez internetu.</li></ol><p style="margin-top:14px"><b>Biały ekran?</b> Kliknij plik prawym przyciskiem, wybierz „Otwórz za pomocą”, a potem Chrome, Edge albo Firefox. Podgląd w komunikatorze albo na dysku w chmurze nie uruchomi gry.</p></section>
+<section><h2>Telefon z Androidem: aplikacja</h2><ol><li>Naciśnij „Pobierz na Androida”. Pobierze się plik omni-hall.apk.</li><li>Otwórz go na telefonie i zgódź się na instalację z tego źródła.</li><li>Ikona Omni Hall pojawi się na ekranie obok innych aplikacji.</li></ol></section>
+<section><h2>Aktualizacja na komputerze</h2><ol><li>Pobierz nowy plik i usuń stary, żeby się nie myliły.</li><li>Otwórz nowy w tej samej przeglądarce co wcześniej. Postępy zostaną.</li><li>W Firefoksie zapisz nowy plik w miejscu starego, pod tą samą nazwą.</li></ol></section>
+<section><h2>Aktualizacja na Androidzie</h2><ol><li>Pobierz nowy plik omni-hall.apk i otwórz go.</li><li>Wybierz „Aktualizuj” albo „Zainstaluj”. Nie odinstalowuj starej gry, bo wtedy znikną postępy.</li></ol></section>
+<section class="all"><p><b>Postępy zostają tam, gdzie grasz.</b> Gra na tej stronie, plik na komputerze i aplikacja mają osobne zapisy.</p></section>
+</div></main>
+<div id="fr" hidden></div>
+<script>{
+const $=i=>document.getElementById(i),st=t=>{$('st').textContent=t;};
+$('pl').addEventListener('click',()=>{const f=document.createElement('iframe');f.src='omni-hall.html';f.title='Omni Hall';f.allow='autoplay; fullscreen; clipboard-write; camera';$('fr').append(f);$('fr').hidden=false;document.body.style.overflow='hidden';f.addEventListener('load',()=>f.focus());});
+const say=e=>st('Pobieranie się zaczęło. '+(e==='ap'?'Gdy plik omni-hall.apk się pobierze, otwórz go i zainstaluj.':'Gdy plik omni-hall.html się pobierze, otwórz go. Jest w folderze Pobrane.'));
+for(const i of['dl','ap'])$(i).addEventListener('click',()=>say(i));
+if(/Android/.test(navigator.userAgent)&&location.hash!=='#html'){$('dl').classList.add('s');$('ap').classList.remove('s');$('dl').before($('ap'));}
+/* the update button in the game leads here with #apk or #html: start at once */
+const go={'#apk':'ap','#html':'dl'}[location.hash];if(go){history.replaceState(null,'',location.pathname);setTimeout(()=>$(go).click(),600);}
+}</script></body></html>
